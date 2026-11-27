@@ -6,8 +6,10 @@ The library computes a frozen `Plan` from provider limits and an average request
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-rate-limit-planner
+pip install "git+https://github.com/Trysac/u204-rate-limit-planner"
 ```
 
 ## Usage
